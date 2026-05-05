@@ -19,12 +19,12 @@ This is your chance to be creative! You could build a quiz game, a story adventu
 
 Your project **must** include all of the following:
 
-- [ ] At least **3 variables** that store meaningful data (use the right data type: `string`, `int`, `double`, or `bool`)
+- [ ] At least **3 variables** that store meaningful data (`string`, `int`, `double`, or `bool`)
 - [ ] At least **one `Console.ReadLine()`** that asks the user for something
 - [ ] At least **one type conversion** (`int.Parse()`, `double.Parse()`, or `Convert.ToInt32()`)
 - [ ] At least **one `if` / `else if` / `else`** statement that changes what happens based on user input or a variable
 - [ ] At least **3 `Console.WriteLine()`** statements that display output to the user
-- [ ] Code that is **readable** — use clear variable names and leave a comment (`//`) explaining each major section
+- [ ] Code that is **readable** — use clear variable names and leave a `//` comment explaining each major section
 
 ---
 
@@ -63,7 +63,8 @@ Your project **must** include all of the following:
 | File | Purpose |
 |------|---------|
 | `Program.cs` | Your starter code file — **write all your code here** |
-| `CSharpFinal2026.csproj` | Project configuration file — do not edit |
+| `CSharpFinal2026.csproj` | Project configuration — do not edit |
+| `CSharpFinal2026.sln` | Visual Studio solution file — open this to launch the project |
 | `PLANNING.md` | Fill this out **before** you start coding |
 | `RUBRIC.md` | How your project will be graded (200 points total) |
 
@@ -71,7 +72,7 @@ Your project **must** include all of the following:
 
 ## 🖥️ Getting Started with GitHub Classroom
 
-This assignment is distributed through **GitHub Classroom**. Follow these steps to get your personal copy and submit your work.
+This assignment is distributed through **GitHub Classroom**. Follow these steps to get your personal copy and open it in Visual Studio.
 
 ### Step 1 — Accept the Assignment
 1. Click the **GitHub Classroom assignment link** provided by your teacher in Canvas.
@@ -79,40 +80,64 @@ This assignment is distributed through **GitHub Classroom**. Follow these steps 
 3. Click **Accept this assignment**. GitHub will automatically create a personal repository for you.
 4. Your repo will be named something like `csharp-final-2026-YourUsername`. This is YOUR copy.
 
-### Step 2 — Edit Your Code
+---
 
-**Option A — Edit directly on GitHub (easiest):**
-1. Open your repository on GitHub.
-2. Click on `Program.cs`.
-3. Click the **pencil icon** (✏️) in the top right to edit.
-4. Write your code, then scroll down and click **Commit changes**.
+## 🛠️ Opening in Visual Studio Community
 
-**Option B — Use a browser-based editor:**
-1. On your repository page, press the period key (`.`) on your keyboard.
-2. This opens **github.dev**, a full code editor in your browser — no download needed.
-3. Edit `Program.cs`, then click the **Source Control** icon on the left sidebar.
-4. Type a commit message and click **Commit & Push**.
+> **Visual Studio Community is free.** Download it at [visualstudio.microsoft.com](https://visualstudio.microsoft.com/vs/community/) if you don’t have it. During install, make sure to select **“.NET desktop development”**.
 
-### Step 3 — Fill Out Your Planning Doc
-1. Click on `PLANNING.md` in your repository.
-2. Edit it (pencil icon) and fill in all sections **before you start coding**.
-3. Commit your changes.
+### Option A — Clone from GitHub (Recommended)
+1. Open **Visual Studio Community**.
+2. On the start screen, click **“Clone a repository”**.
+3. Paste your GitHub repository URL (e.g. `https://github.com/ECCCompSci/csharp-final-2026-YourUsername`) into the box.
+4. Choose a folder on your computer to save it, then click **Clone**.
+5. Visual Studio will open the project automatically. If it doesn’t, double-click `CSharpFinal2026.sln` in the Solution Explorer.
 
-### Step 4 — Submit
-1. Make sure all your changes are committed (saved) to your repository.
-2. Copy the URL of your GitHub repository.
-3. Paste that link into the **Canvas assignment submission box** and submit.
+### Option B — Download ZIP and Open
+1. On your GitHub repository page, click the green **Code** button.
+2. Click **Download ZIP** and extract it to a folder on your computer.
+3. Open **Visual Studio Community**.
+4. Click **Open a project or solution**.
+5. Navigate to the extracted folder and open **`CSharpFinal2026.sln`**.
 
-> ⚠️ **Important:** Your teacher can see every commit you make. Make sure your final code is committed before the deadline!
+---
+
+## ▶️ Running Your Code in Visual Studio
+
+1. Open `Program.cs` from the **Solution Explorer** panel on the right.
+2. Write your code in the sections marked with `// ----`.
+3. Press **F5** (or click the green ▶ **Start** button at the top) to **build and run** your program.
+4. A console window will appear — this is where your program runs and where users type input.
+5. If you see red squiggly lines, hover over them to read the error before running.
+
+> 💡 **Tip:** Press **Ctrl + F5** to run without the debugger — the console window will stay open after the program finishes so you can read the output.
+
+---
+
+## 📤 Submitting from Visual Studio
+
+### If you cloned from GitHub (Option A):
+1. After finishing your code, go to **Git → Commit or Stash** (top menu bar).
+2. Type a commit message like `"Final project complete"` and click **Commit All**.
+3. Then click **Git → Push** to send your code to GitHub.
+4. Copy your repository URL and paste it into the **Canvas assignment submission box**.
+
+### If you downloaded a ZIP (Option B):
+1. Go to your GitHub repository page in a browser.
+2. Click on `Program.cs`, then click the **pencil icon** to edit it.
+3. Copy and paste your finished code from Visual Studio into the browser editor.
+4. Click **Commit changes**, then submit the repo URL in Canvas.
+
+> ⚠️ **Important:** Your teacher can see every commit. Make sure your final code is pushed/committed before the deadline!
 
 ---
 
 ## 🚀 Tips for Success
 
-- **Plan before you code.** Five minutes of planning saves twenty minutes of debugging.
-- **C# requires curly braces `{ }` for every `if`, `else if`, and `else` block** — don’t forget them!
+- **Plan before you code.** Fill out `PLANNING.md` first — it saves time!
+- **C# requires curly braces `{ }` for every `if`, `else if`, and `else` block.**
 - **Every statement ends with a semicolon `;`** — this is different from Python.
-- **Variable types matter.** You must declare `int`, `string`, `double`, or `bool` before using a variable.
-- **Test as you go.** Run your code after each new section.
-- **Commit often** — every time you finish a section, save your work with a commit.
+- **Variable types matter.** Declare `int`, `string`, `double`, or `bool` before using a variable.
+- **Use the Error List** (View → Error List) in Visual Studio to see all errors at once.
+- **Commit often** — every time you finish a section, push your work.
 - **Ask for help early** — don’t wait until the last minute!
